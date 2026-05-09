@@ -1,0 +1,14 @@
+src/main/java/com/example/miniwindows/core/MiniWindowsOS.java
+src/main/java/com/example/miniwindows/core/PackageManager.java
+src/main/java/com/example/miniwindows/core/ProcessManager.java
+src/main/java/com/example/miniwindows/core/Registry.java
+src/main/java/com/example/miniwindows/core/ServiceManager.java
+src/main/java/com/example/miniwindows/core/UserManager.java
+src/main/java/com/example/miniwindows/fs/FileSystemException.java
+src/main/java/com/example/miniwindows/fs/VirtualFileSystem.java
+src/main/java/com/example/miniwindows/fs/VNode.java
+src/main/java/com/example/miniwindows/Main.java
+src/main/java/com/example/miniwindows/server/HttpControlServer.java
+src/main/java/com/example/miniwindows/shell/CommandResult.java
+src/main/java/com/example/miniwindows/shell/CommandShell.java
+src/main/java/com/example/miniwindows/util/JsonUtil.java

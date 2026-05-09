@@ -1,0 +1,6 @@
+src/test/java/com/example/miniwindows/Assertions.java
+src/test/java/com/example/miniwindows/FileSystemTest.java
+src/test/java/com/example/miniwindows/PersistenceTest.java
+src/test/java/com/example/miniwindows/ShellCommandTest.java
+src/test/java/com/example/miniwindows/SystemManagersTest.java
+src/test/java/com/example/miniwindows/TestRunner.java
